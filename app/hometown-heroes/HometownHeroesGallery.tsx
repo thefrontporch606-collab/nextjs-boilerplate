@@ -143,37 +143,55 @@ function ProfileDialog({ hero, onClose }: { hero: Veteran; onClose: () => void }
   );
 }
 
+const serviceBranches = ["Army", "Marine Corps", "Navy", "Air Force", "Coast Guard", "Space Force"] as const;
+
+function RequiredMark() {
+  return (
+    <>
+      <span className={styles.required} aria-hidden="true"> *</span>
+      <span className={styles.srOnly}> required</span>
+    </>
+  );
+}
+
 function SubmitFields({ fieldId }: { fieldId: string }) {
+  const clearCustomValidity = (event: FormEvent<HTMLInputElement | HTMLSelectElement>) => {
+    event.currentTarget.setCustomValidity("");
+  };
+
   return (
     <>
       <input type="hidden" name="_subject" value="New Hometown Hero Submission" />
       <label className={styles.field} htmlFor={`${fieldId}-rank`}>
-        <span>Rank</span>
-        <input id={`${fieldId}-rank`} name="rank" placeholder="Rank" />
+        <span>Rank<RequiredMark /></span>
+        <input id={`${fieldId}-rank`} name="rank" placeholder="Rank" required aria-required="true" onInput={clearCustomValidity} />
       </label>
       <label className={styles.field} htmlFor={`${fieldId}-name`}>
-        <span>Full name <span className={styles.required}>(required)</span></span>
-        <input id={`${fieldId}-name`} name="name" placeholder="Full name" required />
+        <span>Full name<RequiredMark /></span>
+        <input id={`${fieldId}-name`} name="name" placeholder="Full name" required aria-required="true" onInput={clearCustomValidity} />
       </label>
       <label className={styles.field} htmlFor={`${fieldId}-city`}>
-        <span>City / hometown <span className={styles.required}>(required)</span></span>
-        <input id={`${fieldId}-city`} name="city" placeholder="City / hometown" required />
+        <span>City / hometown<RequiredMark /></span>
+        <input id={`${fieldId}-city`} name="city" placeholder="City / hometown" required aria-required="true" onInput={clearCustomValidity} />
       </label>
       <label className={styles.field} htmlFor={`${fieldId}-branch`}>
-        <span>Branch of service <span className={styles.required}>(required)</span></span>
-        <input id={`${fieldId}-branch`} name="branch" placeholder="Branch of service" required />
+        <span>Branch of service<RequiredMark /></span>
+        <select id={`${fieldId}-branch`} name="branch" required aria-required="true" defaultValue="" onChange={clearCustomValidity}>
+          <option value="" disabled>Select a branch</option>
+          {serviceBranches.map((branch) => <option key={branch} value={branch}>{branch}</option>)}
+        </select>
       </label>
       <label className={styles.field} htmlFor={`${fieldId}-campaign`}>
-        <span>Campaign, era, or conflict</span>
-        <input id={`${fieldId}-campaign`} name="campaign" placeholder="Campaign, era, or conflict" />
+        <span>Campaign, era, or conflict<RequiredMark /></span>
+        <input id={`${fieldId}-campaign`} name="campaign" placeholder="Campaign, era, or conflict" required aria-required="true" onInput={clearCustomValidity} />
       </label>
       <label className={styles.field} htmlFor={`${fieldId}-years`}>
-        <span>Service dates, if known</span>
-        <input id={`${fieldId}-years`} name="years" placeholder="Service dates, if known" />
+        <span>Service dates<RequiredMark /></span>
+        <input id={`${fieldId}-years`} name="years" placeholder="Service dates" required aria-required="true" onInput={clearCustomValidity} />
       </label>
       <label className={styles.field} htmlFor={`${fieldId}-photo`}>
-        <span>Photo</span>
-        <input id={`${fieldId}-photo`} type="file" name="photo" accept="image/*" />
+        <span>Photo<RequiredMark /></span>
+        <input id={`${fieldId}-photo`} type="file" name="photo" accept="image/*" required aria-required="true" onChange={clearCustomValidity} />
       </label>
     </>
   );
@@ -200,6 +218,29 @@ function SubmitDialog({ onClose }: { onClose: () => void }) {
   const ref = useDialog(onClose);
   const titleId = useId();
   const fieldId = useId();
+  const [formError, setFormError] = useState("");
+
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
+    const form = event.currentTarget;
+    let invalid = false;
+    for (const field of Array.from(form.elements)) {
+      if (!(field instanceof HTMLInputElement || field instanceof HTMLSelectElement)) continue;
+      if (field.type === "hidden" || field.type === "submit") continue;
+      if (field instanceof HTMLInputElement && field.type === "file") {
+        const missingPhoto = !field.files || field.files.length === 0;
+        field.setCustomValidity(missingPhoto ? "A photo is required." : "");
+      } else {
+        field.setCustomValidity(field.value.trim() === "" ? "This field is required." : "");
+      }
+      if (!field.checkValidity()) invalid = true;
+    }
+    if (invalid) {
+      event.preventDefault();
+      setFormError("All fields are required. A submission with any blank field or missing photo will not be processed.");
+      form.reportValidity();
+      form.querySelector<HTMLElement>(":invalid")?.focus();
+    }
+  };
 
   return (
     <div className={styles.backdrop} onClick={onClose}>
@@ -207,9 +248,13 @@ function SubmitDialog({ onClose }: { onClose: () => void }) {
         <button type="button" className={styles.close} onClick={onClose} aria-label="Close">✕</button>
         <div className={styles.modalCopy}>
           <h2 id={titleId}>Submit a Hometown Hero</h2>
+          <p className={styles.disclaimer}>
+            All fields are required. If any field is left blank, the submission will not be processed. Every card on the Hometown Heroes Wall needs the same information.
+          </p>
           <p className={styles.formIntro}>Help us honor a veteran from our community. Submissions are reviewed before publication.</p>
-          <form action={FORM_ACTION} method="POST" encType="multipart/form-data" className={styles.form}>
+          <form action={FORM_ACTION} method="POST" encType="multipart/form-data" className={styles.form} onSubmit={onSubmit} noValidate>
             <SubmitFields fieldId={fieldId} />
+            {formError ? <p className={styles.formError} role="alert">{formError}</p> : null}
             <button type="submit" className={styles.primary}>Honor This Hero</button>
           </form>
         </div>
