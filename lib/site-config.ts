@@ -15,7 +15,7 @@ export const siteConfig = {
 
 export const primaryNavigation = [
   { label: "Home", href: "/" },
-  { label: "Veteran Support", href: "/veteran-support" },
+  { label: "Veteran Support", href: "/request-support" },
   { label: "Veteran Resources", href: "/veteran-resources" },
   { label: "Shop", href: "/shop" },
   { label: "Hometown Heroes", href: "/hometown-heroes" },
