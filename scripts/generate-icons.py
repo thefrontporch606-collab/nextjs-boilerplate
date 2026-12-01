@@ -6,9 +6,12 @@ Sources
       Transparent porch emblem. Drives favicon.ico, icon.png, and icon-192.png.
   brand/app-icon.png
       Square app-icon master. Drives the Apple touch icon and the manifest
-      icons (192 and 512). This file is created once from the emblem on a
-      solid white square. Replace this one file with the rounded-square app
-      icon, then rerun this script. Do not edit the generated PNGs by hand.
+      icons (192 and 512, purpose any). This file is created once from the
+      emblem on a solid white square. Replace this one file with the
+      rounded-square app icon, then rerun this script. Do not edit the
+      generated PNGs by hand.
+  The maskable 512 icon is always rebuilt from the emblem with 20% padding
+  on white, so Android can crop it without cutting off the porch.
 
 Requires Pillow (pip install pillow). Not part of the Cloudflare build;
 the generated files in public/ are what get deployed.
@@ -32,6 +35,9 @@ WHITE = (255, 255, 255, 255)
 # enough to read. 6.25% is 1px at 16 and 2px at 32.
 FAVICON_PADDING = 0.0625
 LARGE_PADDING = 0.08
+# Maskable icons are cropped to a circle or squircle. Keep the emblem inside
+# the center 60% so the outer 20% on each side can be masked away.
+MASKABLE_PADDING = 0.2
 
 
 def trim(image: Image.Image, threshold: int = 8) -> Image.Image:
@@ -138,6 +144,10 @@ def main() -> None:
     save_png(square_from_master(app_icon, 180), PUBLIC / "apple-touch-icon.png")
     save_png(square_from_master(app_icon, 192), PUBLIC / "app-icon-192.png")
     save_png(square_from_master(app_icon, 512), PUBLIC / "app-icon-512.png")
+    save_png(
+        fit_square(emblem, 512, MASKABLE_PADDING, WHITE).convert("RGB"),
+        PUBLIC / "app-icon-maskable-512.png",
+    )
 
     with Image.open(PUBLIC / "favicon.ico") as favicon:
         print("favicon.ico sizes:", sorted(favicon.info.get("sizes", [])))
@@ -147,6 +157,7 @@ def main() -> None:
         "apple-touch-icon.png",
         "app-icon-192.png",
         "app-icon-512.png",
+        "app-icon-maskable-512.png",
     ):
         with Image.open(PUBLIC / name) as image:
             print(f"{name}: {image.size} {image.mode}")
