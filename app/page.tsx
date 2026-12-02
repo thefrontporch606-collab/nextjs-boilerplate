@@ -2,14 +2,14 @@ import Link from "next/link";
 import styles from "./home.module.css";
 
 const pathways = [
-  { title: "I need help now", description: "Find crisis support, housing help, food assistance, transportation, health care, and other urgent services.", href: "/veteran-support", label: "Find veteran support" },
+  { title: "I need help now", description: "Find crisis support, housing help, food assistance, transportation, health care, and other urgent services.", href: "/request-support", label: "Find veteran support" },
   { title: "I am looking for resources", description: "Browse local, regional, Kentucky, and federal organizations that serve veterans and their families.", href: "/veteran-resources", label: "Explore veteran resources" },
   { title: "I want to honor a veteran", description: "Visit Hometown Heroes to remember the fallen and recognize veterans from our communities.", href: "/hometown-heroes", label: "Visit Hometown Heroes" },
 ];
 
 const landingNavigation = [
   { label: "Home", href: "/" },
-  { label: "Veteran Support Request", href: "/veteran-support" },
+  { label: "Veteran Support Request", href: "/request-support" },
   { label: "Veteran Resources", href: "/veteran-resources" },
   { label: "Hometown Heroes", href: "/hometown-heroes" },
   { label: "Shop", href: "/shop" },

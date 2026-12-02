@@ -47,7 +47,7 @@ export default function VeteranResourcesPage() {
       <section className="quick-links" aria-label="Immediate veteran support contacts">
         <a href="tel:988"><strong>Veterans Crisis Line</strong><span>Dial 988, then press 1</span></a>
         <a href="tel:18774243838"><strong>Homeless Veterans Line</strong><span>877-424-3838</span></a>
-        <Link href="/veteran-support"><strong>The Front Porch</strong><span>Submit a support request</span></Link>
+        <Link href="/request-support"><strong>The Front Porch</strong><span>Submit a support request</span></Link>
       </section>
 
       <section className="directory" aria-label="Veteran resources directory">
