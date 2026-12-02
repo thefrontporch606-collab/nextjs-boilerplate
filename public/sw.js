@@ -25,9 +25,12 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+function isFormSubmit(url) {
+  return url.hostname === "formsubmit.co" || url.hostname.endsWith(".formsubmit.co");
+}
+
 self.addEventListener("fetch", (event) => {
   const request = event.request;
-  if (request.method !== "GET") return;
 
   let url;
   try {
@@ -36,13 +39,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (
-    url.hostname === "formsubmit.co" ||
-    url.hostname.endsWith(".formsubmit.co")
-  ) {
-    return;
-  }
+  // Leave every FormSubmit request, including the support application POST, to the network.
+  if (isFormSubmit(url)) return;
 
+  if (request.method !== "GET") return;
   if (request.mode !== "navigate") return;
 
   event.respondWith(
