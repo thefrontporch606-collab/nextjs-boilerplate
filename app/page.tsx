@@ -7,24 +7,11 @@ const pathways = [
   { title: "I want to honor a veteran", description: "Visit Hometown Heroes to remember the fallen and recognize veterans from our communities.", href: "/hometown-heroes", label: "Visit Hometown Heroes" },
 ];
 
-const landingNavigation = [
-  { label: "Home", href: "/" },
-  { label: "Veteran Support Request", href: "/request-support" },
-  { label: "Veteran Resources", href: "/veteran-resources" },
-  { label: "Hometown Heroes", href: "/hometown-heroes" },
-  { label: "Shop", href: "/shop" },
-];
-
 export default function HomePage() {
   return (
     <main id="main-content" className={styles.homePage}>
       <section className={styles.landingHero} aria-label="The Front Porch">
-        <nav className={styles.landingNav} aria-label="Landing page navigation">
-          {landingNavigation.map((item) => (
-            <Link key={item.href} href={item.href}>{item.label}</Link>
-          ))}
-          <a href="https://givebutter.com/donate-to-the-front-porch-nebqxb" target="_blank" rel="noreferrer">Donate</a>
-        </nav>
+        {/* Hero image slot. Replace public/hero/home-hero.jpg to swap this image. */}
       </section>
 
       <div className={styles.crisisRow}>
