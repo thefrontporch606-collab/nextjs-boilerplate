@@ -8,6 +8,14 @@ const directoryLink = { label: "Veteran resources", href: "/veteran-resources" }
 const supportLink = { label: "Request Front Porch support", href: "/request-support" };
 const discountLink = { label: "All listed discounts", href: "/veteran-discounts" };
 const vaForms = { label: "Search official VA forms", href: "https://www.va.gov/find-forms/" };
+const directDepositPortal = {
+  label: "Manage direct deposit on VA.gov",
+  href: "https://www.va.gov/profile/financial-information/direct-deposit",
+};
+const directDepositHelp = {
+  label: "VA direct deposit instructions",
+  href: "https://www.va.gov/change-direct-deposit/",
+};
 const reviewLink = { label: "Compare VA decision review options", href: "https://www.va.gov/decision-reviews/" };
 const calendarLinks = [
   { label: "Kentucky Veterans Affairs calendar", href: "https://veterans.ky.gov/Pages/Calendar.aspx" },
@@ -110,6 +118,22 @@ export function porchAnswer(question: string, directory: VeteranResourceCategory
   }
   if (/\b(\d{3}[- ]\d{2}[- ]\d{4}|\d{9})\b/.test(query)) {
     return { text: "Please remove any Social Security or claim number and try again. A county and a short description of what you need are enough to start.", links: [supportLink] };
+  }
+
+  const depositQuestion = /\bdirect[\s-]*deposits?\b/i.test(query)
+    || /\b(?:bank(?:ing)? (?:account|details|info(?:rmation)?)|routing number)\b/i.test(query)
+      && /\b(?:va|disability|pension|benefits?|gi bill)\b/i.test(query);
+  if (depositQuestion) {
+    if (/\b(?:travel pay|travel reimbursement|mileage|caregiver|stipend|copay|co-pay|life insurance|champva|sbhcbp|cwvv)\b/i.test(query)) {
+      return {
+        text: "VA uses a separate process for this type of payment. Open the VA guide and choose your payment type for the correct portal or form. Enter banking information only through VA’s official process.",
+        links: [{ label: "VA direct deposit by payment type", href: "https://www.va.gov/resources/direct-deposit-for-your-va-payments/" }],
+      };
+    }
+    return {
+      text: "Sign in to your VA.gov profile to manage direct deposit for VA disability compensation, pension, or education benefits. Choose your benefit, select Edit, and save your changes. Enter bank details only on VA.gov.",
+      links: [directDepositPortal, directDepositHelp],
+    };
   }
 
   const where = (query.match(locationPattern) ?? []).map((place) => place.toLowerCase());
