@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { ServiceWorkerRegister } from "@/components/pwa/ServiceWorkerRegister";
 import { SiteHeader } from "@/components/navigation/SiteHeader";
 import { siteConfig } from "@/lib/site-config";
+import { PorchChat } from "@/components/porch-chat/PorchChat";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -77,6 +78,7 @@ export default function RootLayout({
         <ServiceWorkerRegister />
         <SiteHeader />
         <div id="main-content">{children}</div>
+        <PorchChat />
       </body>
     </html>
   );
