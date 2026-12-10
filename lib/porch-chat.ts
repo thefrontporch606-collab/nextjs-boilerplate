@@ -230,6 +230,10 @@ export function porchAnswer(question: string, directory: VeteranResourceCategory
   const counties = explicitCounties.length ? explicitCounties : where.flatMap((place) => places[place].split(" "));
   const results = directory.flatMap((category) => category.groups.flatMap(([scope, resources]) => resources.map((resource) => {
     const name = resource.name.toLowerCase();
+    const namedCounties = Array.from(name.matchAll(countyPattern), (match) => match[1]);
+    const explicitCountyConflict = scope === "Local" && explicitCounties.length > 0
+      && namedCounties.length > 0 && namedCounties.every((county) => !explicitCounties.includes(county));
+    if (explicitCountyConflict) return { resource, scope, score: 0 };
     const detail = `${resource.desc} ${resource.note}`.toLowerCase();
     const geography = `${name} ${detail} ${resource.address.toLowerCase()}`;
     const textScore = terms.reduce((sum, term) => sum + (name.includes(term) ? 4 : detail.includes(term) ? 2 : 0), 0);
