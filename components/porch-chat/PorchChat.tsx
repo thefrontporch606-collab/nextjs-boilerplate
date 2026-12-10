@@ -88,7 +88,14 @@ export function PorchChat() {
   return <>
     <button ref={launcher} type="button" className={styles.launcher} onClick={show}
       aria-label="Open The Front Porch chat" aria-haspopup="dialog" aria-controls="porch-chat" aria-expanded={open}>
-      <Image src={icon} alt="" width={64} height={64} />
+      <span className={styles.launcherHint} aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.4-3.4A7.5 7.5 0 1 1 20 11.5Z" />
+          <path d="M9 12h.01M12.5 12h.01M16 12h.01" strokeWidth="2.5" />
+        </svg>
+        Chat
+      </span>
+      <span className={styles.launcherChair}><Image src={icon} alt="" width={64} height={64} /></span>
     </button>
     <dialog ref={dialog} id="porch-chat" className={styles.panel} aria-labelledby="porch-chat-title" onClose={close}>
       <header className={styles.header}>
