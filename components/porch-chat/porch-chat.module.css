@@ -8,17 +8,40 @@
 
 .launcher {
   z-index: 1000;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 40px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.launcherHint, .launcherChair {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  box-shadow: 0 4px 20px #06205050;
+}
+
+.launcherHint {
+  min-height: 44px;
+  gap: 6px;
+  padding-inline: 10px;
+  border-radius: 24px;
+  color: #0b2a5b;
+  background: #f5f8fc;
+  font: 750 .875rem/1 system-ui, sans-serif;
+}
+
+.launcherChair {
   width: 70px;
   height: 70px;
-  padding: 0;
   overflow: hidden;
   border-radius: 50%;
-  border: 2px solid #fff;
   background: #0b2a5b;
-  cursor: pointer;
-  box-shadow: 0 4px 20px #06205050;
 }
 
 .launcher img, .header img { display: block; border-radius: 50%; }
