@@ -31,3 +31,38 @@
   .group { flex-wrap: wrap; justify-content: center; width: 100%; min-width: 0; }
   .group[aria-hidden="true"], .pause { display: none; }
 }
+
+/* The first track is 15% wider; all cards in a row have equal height. */
+.page { background: #0a1628; color: #fff; padding-bottom: 2rem; }
+.preview > p:first-child { color: #ecd598; text-transform: uppercase; font-weight: 750; letter-spacing: .13em; font-size: .75rem; }
+.catalog { max-width: 76rem; margin: 0 auto; padding: 0 clamp(.5rem, 3vw, 2rem); }
+.catalogHeading { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; margin: 0 0 .85rem; }
+.catalogHeading h2 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.85rem); font-weight: 780; }
+.catalogHeading span { color: #c7d3e7; font-size: .86rem; }
+.lotGrid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1.15fr) repeat(2, minmax(0, 1fr)); gap: clamp(.3rem, 1.65vw, 1.2rem); }
+.lotGrid li { min-width: 0; }
+.lotCard { height: 100%; border: 1px solid #30435f; border-radius: clamp(.4rem, 1.3vw, .8rem); overflow: hidden; color: #fff; background: #0f1f3a; }
+.lotCard[data-featured="true"] { border-color: #9f8450; }
+.lotMedia { display: grid; place-items: center; background: #182d4a; color: #97aac7; height: clamp(4rem, 15vw, 12rem); overflow: hidden; }
+.lotMedia img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.lotInfo { padding: clamp(.33rem, 1.7vw, 1rem); }
+.lotKicker { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; color: #ecd598; font-weight: 700; font-size: clamp(.65rem, 1.45vw, .83rem); }
+.lotInfo h3 { font-size: clamp(.78rem, 2vw, 1.25rem); line-height: 1.2; margin: .32em 0; font-weight: 760; overflow-wrap: anywhere; }
+.lotInfo p { font-size: clamp(.68rem, 1.55vw, .92rem); line-height: 1.3; color: #c7d3e7; margin: 0; }
+.auctionFooter { display: flex; justify-content: center; padding: 1.5rem .75rem 1rem; }
+.auctionFooter a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .2em; color: #ecd598; }
+.staffPage { margin: 0 auto; max-width: 65rem; padding: 2rem 1rem 6rem; }
+.staffPage h1 { font-size: clamp(1.7rem, 4vw, 2.65rem); line-height: 1.15; margin-top: 1.15rem; font-weight: 800; }
+.staffPage > a { text-decoration: underline; }
+.staffEditor { margin-top: 1.5rem; border: 1px solid #c7d3e7; border-radius: .65rem; padding: 1rem; }
+.staffEditor summary { cursor: pointer; font-weight: 750; padding-block: .65rem; }
+.editorLayout { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.editorForm { display: grid; gap: .85rem; min-width: 0; padding: 0; border: 0; }
+.editorForm label, .slotPicker { display: grid; gap: .3rem; font-weight: 620; }
+.editorForm input, .editorForm textarea, .slotPicker select { color: #102442; background: #fff; border: 1px solid #60718a; border-radius: .35rem; padding: .55rem .6rem; width: 100%; font-size: 1rem; min-height: 44px; }
+.slotPicker { display: grid; margin: 1rem 0; max-width: 20rem; }
+.editorForm button { background: #0b2a5b; color: white; border-radius: .35rem; padding: .55rem .75rem; min-height: 44px; justify-self: start; cursor: pointer; }
+.editorForm button:disabled { opacity: .65; cursor: wait; }
+.editorStatus { min-height: 1.25rem; margin: 0; }
+.savedDescription { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 660px) { .editorLayout { grid-template-columns: 1fr; } }
