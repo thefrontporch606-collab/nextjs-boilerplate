@@ -28,6 +28,9 @@ export function SiteHeader() {
 
         <nav id="primary-navigation" className={`site-header__nav ${menuOpen ? "is-open" : ""}`} aria-label="Primary navigation">
           {primaryNavigation.map((item) => {
+            if ("external" in item && item.external) {
+              return <a key={item.href} href={item.href} className="site-header__nav-link" target="_blank" rel="noreferrer">{item.label}</a>;
+            }
             const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
             return <Link key={item.href} href={item.href} className="site-header__nav-link" aria-current={active ? "page" : undefined}>{item.label}</Link>;
           })}
