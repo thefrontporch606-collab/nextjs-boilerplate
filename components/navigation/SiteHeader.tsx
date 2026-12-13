@@ -1,15 +1,19 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { primaryNavigation, siteConfig } from "@/lib/site-config";
 
 export function SiteHeader() {
   const pathname = usePathname();
+  return pathname === "/" ? null : <InteriorHeader key={pathname} pathname={pathname} />;
+}
+
+function InteriorHeader({ pathname }: { pathname: string }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  useEffect(() => setMenuOpen(false), [pathname]);
 
   return (
     <header className="site-header">
@@ -21,7 +25,7 @@ export function SiteHeader() {
 
         <Link className="site-header__brand" href="/" aria-label="The Front Porch home">
           <span className="site-header__brand-mark site-header__brand-mark--logo">
-            <img src="/frontporch-logo.PNG" alt="" />
+            <Image src="/frontporch-logo.PNG" alt="" width={32} height={32} unoptimized />
           </span>
           <span className="site-header__brand-name">The Front Porch</span>
         </Link>
