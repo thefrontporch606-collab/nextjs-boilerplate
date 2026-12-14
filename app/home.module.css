@@ -61,8 +61,8 @@
 
 .employment { margin: 6.5% 0 0; }
 .employment > h2 { margin: 0 0 .7rem; font-size: clamp(1.35rem,3.3vw,2.25rem); }
-.jobSources { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(.75rem,2.1vw,1.5rem); }
 .jobPanel { min-width: 0; background: #fff; border: 1px solid #b7c4d2; border-radius: .85rem; padding: clamp(.85rem,2vw,1.55rem); }
+.jobPanel > section + section { margin-top: 1.25rem; }
 .jobPanel h3 { font-size: 1.25rem; margin: 0 0 .45rem; }
 .jobPanel p { margin: 0 0 .85rem; line-height: 1.4; }
 .jobPanel .jobNote { color: #374960; font-size: .875rem; }
@@ -72,4 +72,3 @@
 .jobRows a:hover strong { text-decoration: underline; }
 .jobRows a span { font-size: .875rem; color: #374960; }
 .jobMore { display: inline-flex; align-items: center; gap: .35em; min-height: 44px; font-weight: 750; text-underline-offset: .2em; }
-@media (max-width: 620px) { .jobSources { grid-template-columns: 1fr; } }

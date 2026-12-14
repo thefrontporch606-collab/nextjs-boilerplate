@@ -33,12 +33,12 @@ export function Employment() {
   return (
     <section className={styles.employment} aria-labelledby="employment-title">
       <h2 id="employment-title">Employment</h2>
-      <div className={styles.jobSources}>
-        <section className={styles.jobPanel} aria-labelledby="usajobs-heading">
+      <div className={styles.jobPanel}>
+        <section aria-labelledby="usajobs-heading">
           <h3 id="usajobs-heading">USAJOBS</h3>
           <p>New federal job announcements in Kentucky, open to the public.</p>
           <div aria-live="polite">
-            {feed?.jobs.length ? (
+            {feed && feed.jobs.length > 0 && (
               <>
                 <ol className={styles.jobRows}>
                   {feed.jobs.map(job => <li key={job.url}>
@@ -47,17 +47,11 @@ export function Employment() {
                 </ol>
                 {feed.checkedAt && <p className={styles.jobNote}>Retrieved from USAJOBS on <time dateTime={feed.checkedAt}>{feed.checkedAt.slice(0, 10)}</time>. This site is not endorsed by the U.S. Office of Personnel Management.</p>}
               </>
-            ) : (
-              <p className={styles.jobNote}>
-                {feed === null ? "Checking for new listings…" :
-                  feed.status === "ok" ? "No jobs were returned by the feed. See USAJOBS for current results." :
-                  "Live listings aren’t available here. View current announcements on USAJOBS."}
-              </p>
             )}
           </div>
           <a className={styles.jobMore} href={usaSearch}>Browse USAJOBS listings <span aria-hidden="true">→</span></a>
         </section>
-        <section className={styles.jobPanel} aria-labelledby="indeed-heading">
+        <section aria-labelledby="indeed-heading">
           <h3 id="indeed-heading">Indeed</h3>
           {indeedApp && indeedPlacement && (
             <IndeedListings app={indeedApp} placement={indeedPlacement} />
