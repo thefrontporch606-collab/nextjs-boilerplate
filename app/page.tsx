@@ -20,6 +20,11 @@ const pathways = [
   { category: "Honor & memorial", title: "Honor a Veteran", description: "Visit Hometown Heroes to remember the fallen and recognize the veterans who have served our community.", href: "/hometown-heroes", label: "Visit Hometown Heroes", art: "heroes", size: [140, 141] },
 ] as const;
 
+const statisticTitles = [
+  "Veteran homelessness", "Housing risk", "Employment",
+  "PTSD and mental health", "Suicide and care gaps", "Food insecurity",
+] as const;
+
 export default function HomePage() {
   return (
     <div className={styles.home}>
@@ -42,7 +47,7 @@ export default function HomePage() {
       </header>
       <main id="home-content" tabIndex={-1}>
         <h1 className={styles.srOnly}>The Front Porch: Proudly supporting Southeastern Kentucky’s veterans</h1>
-        <Image className={styles.hero} src="/home/hero.webp" alt="" width={1008} height={521} preload unoptimized />
+        <Image className={styles.hero} src="/home/front-porch-sunrise.jpg" alt="" width={1620} height={815} preload unoptimized />
 
         <div className={styles.wrap}>
           <section className={styles.lines} aria-label="Veteran helplines">
@@ -67,14 +72,14 @@ export default function HomePage() {
             ))}
           </section>
 
-          <section className={styles.updates} aria-label="Veteran assistance and auction">
-            <figure className={styles.statistics}>
-              <Image src="/home/veteran-statistics.webp" alt="Veteran statistics infographic: veteran homelessness, housing risk, employment, PTSD and mental health, suicide and care gaps, and food insecurity." width={513} height={287} unoptimized />
-            </figure>
-            <Link className={styles.auction} href="/auction">
-              <Image src="/home/auction.webp" alt="The Front Porch Online Auction. Bid, support, give back." width={436} height={240} unoptimized />
-              <span className={styles.auctionButton}>Go To Auction <span aria-hidden="true">→</span></span>
-            </Link>
+          <Link className={styles.auctionPanel} href="/auction" aria-label="Go To Auction">
+            <Image src="/home/online-auction-panel.webp" alt="The Front Porch Online Auction. Bid, support, give back. Supporting veterans in Southeastern Kentucky. Go To Auction." width={715} height={400} unoptimized />
+          </Link>
+
+          <section className={styles.statisticsGrid} aria-label="Veteran statistics">
+            {statisticTitles.map((title, index) => (
+              <Image key={title} src={`/home/veteran-stat-${index + 1}.webp`} alt={title} width={334} height={280} unoptimized />
+            ))}
           </section>
 
           <section className={styles.newsletter} aria-labelledby="newsletter-title">
