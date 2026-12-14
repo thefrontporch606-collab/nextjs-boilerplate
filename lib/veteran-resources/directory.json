@@ -131,6 +131,24 @@
             "website": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
             "address": "",
             "note": "The official PACT Act benefits page does not list a separate hotline; use the VA main benefits line or Ask VA."
+          },
+          {
+            "name": "VA Solid Start",
+            "desc": "VA outreach for recently separated service members during their first year after separation, with help finding VA benefits and partner resources.",
+            "phone": "(800) 827-0611",
+            "email": "",
+            "website": "https://www.va.gov/service-member-benefits/solid-start/",
+            "address": "",
+            "note": ""
+          },
+          {
+            "name": "VA Decision Reviews — Supplemental Claims and Higher-Level Reviews",
+            "desc": "Official VA guidance for requesting a Supplemental Claim or Higher-Level Review after a VA decision. Also explains when a Board Appeal is an option.",
+            "phone": "(800) 827-1000",
+            "email": "",
+            "website": "https://www.va.gov/decision-reviews/",
+            "address": "",
+            "note": "Choose the page for your decision type and check the deadline on your decision letter."
           }
         ]
       ]
@@ -1055,6 +1073,33 @@
             "website": "https://ky.ng.mil/Benefits-Resources/Family-Assistance-Center/",
             "address": "",
             "note": "Statewide 24/7 hotline verified on the official Wendell H. Ford Regional Training Center Family Programs page and the official Air Force Benefits Kentucky resource locator (the ky.ng.mil FAC page itself returned 403 to our fetch). The Air Force Benefits page also lists Lead Soldier and Family Readiness at (502) 607-1513."
+          },
+          {
+            "name": "Kentucky Proud — Homegrown By Heroes",
+            "desc": "Marketing and branding program for eligible Kentucky Veteran and military farmers and agribusinesses.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.kyproud.com/programs/homegrown-by-heroes",
+            "address": "",
+            "note": "Kentucky Proud membership and military-status documentation are required. This is not a cash grant."
+          },
+          {
+            "name": "Kentucky Military Commercial Driver License Test Waivers",
+            "desc": "Qualifying current or recently separated military drivers may apply for a waiver of certain Kentucky CDL tests based on their military training and experience.",
+            "phone": "",
+            "email": "",
+            "website": "https://drive.ky.gov/Drivers/Pages/CDL.aspx",
+            "address": "",
+            "note": "Eligibility and which tests may be waived vary; see the Military CDL section."
+          },
+          {
+            "name": "Kentucky Service-Disabled Veteran-Owned Small Business Certification",
+            "desc": "State certification for qualifying small businesses majority owned by Veterans with service-connected disabilities.",
+            "phone": "(502) 564-2874",
+            "email": "Finance.SDVOSB@ky.gov",
+            "website": "https://finance.ky.gov/office-of-the-secretary/office-of-equal-employment-opportunity-contract-compliance/sdvosb/Pages/default.aspx",
+            "address": "",
+            "note": ""
           }
         ]
       ],
@@ -1206,6 +1251,15 @@
             "website": "https://parks.ky.gov/parks/park-listings/deals",
             "address": "",
             "note": "Reservations for the 100% disabled-veteran free stay are made by calling the park of choice, no more than 10 days before arrival. Bring the VA disability letter and proof of Kentucky residency. Memorial Day–Labor Day and October stays must start/end Sunday–Thursday. The free accommodation applies only to the room, cottage, or campsite occupied by the veteran."
+          },
+          {
+            "name": "USA Cares — Veteran and Family Support",
+            "desc": "Kentucky-based nonprofit offering application-based financial assistance and employment support for military and Veteran families.",
+            "phone": "(800) 773-0387",
+            "email": "info@usacares.org",
+            "website": "https://usacares.org/gethelp/",
+            "address": "",
+            "note": "Eligibility and awards vary by program. Check the application details before applying."
           }
         ]
       ],
@@ -1256,6 +1310,15 @@
             "website": "https://www.va.gov/pension/",
             "address": "",
             "note": ""
+          },
+          {
+            "name": "VA Debt Management Center",
+            "desc": "Official help for VA benefits overpayments, repayment options, and requests for debt relief.",
+            "phone": "(800) 827-0648",
+            "email": "",
+            "website": "https://www.va.gov/resources/va-debt-management/",
+            "address": "",
+            "note": "VA health care copay relief is handled separately: https://www.va.gov/health-care/pay-copay-bill/financial-hardship/"
           }
         ]
       ]
@@ -1293,6 +1356,15 @@
             "website": "https://www.va.gov/huntington-health-care/locations/prestonsburg-va-clinic/",
             "address": "236 North Highland Ave, Prestonsburg, KY 41653-1214",
             "note": "Address and main phone confirmed on the official VA Prestonsburg clinic page (JSON-LD). An older public listing at 5230 KY Route 321 is outdated; use the North Highland Avenue address."
+          },
+          {
+            "name": "VA Medical Foster Homes — Prestonsburg and Lexington",
+            "desc": "Residential care in a private home with a caregiver, coordinated with VA Home Based Primary Care as an alternative to nursing home care for eligible Veterans.",
+            "phone": "Prestonsburg: (606) 886-1970; Lexington: (859) 233-4511",
+            "email": "",
+            "website": "https://www.va.gov/geriatrics/pages/Medical_Foster_Homes.asp",
+            "address": "",
+            "note": "Ask a VA social worker about eligibility, placement availability, and costs. Veterans generally pay the caregiver."
           }
         ]
       ],
@@ -1397,6 +1469,15 @@
             "website": "https://www.va.gov/louisville-health-care/locations/robley-rex-department-of-veterans-affairs-medical-center/",
             "address": "800 Zorn Avenue, Louisville, KY 40206-1433",
             "note": ""
+          },
+          {
+            "name": "Epilepsy Foundation of Kentuckiana — Operation Outreach",
+            "desc": "Education, support, and advocacy for Kentucky Veterans and families affected by epilepsy or seizures, including post-traumatic epilepsy.",
+            "phone": "(502) 907-1536",
+            "email": "dbow@efky.org",
+            "website": "https://www.efky.org/veterans/operation-outreach",
+            "address": "",
+            "note": ""
           }
         ]
       ],
@@ -1492,6 +1573,42 @@
             "website": "https://www.va.gov/mountain-home-health-care/locations/james-h-quillen-department-of-veterans-affairs-medical-center/",
             "address": "Corner of Lamont Street and Veterans Way, Mountain Home, TN 37684",
             "note": ""
+          },
+          {
+            "name": "VA Dental Insurance Program",
+            "desc": "Optional private dental insurance plans for eligible Veterans enrolled in VA health care and eligible CHAMPVA beneficiaries.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.va.gov/health-care/about-va-health-benefits/dental-care/dental-insurance/",
+            "address": "",
+            "note": "Plans charge premiums. This is separate from VA dental care eligibility."
+          },
+          {
+            "name": "VA Veteran-Directed Care",
+            "desc": "Eligible Veterans can direct their own home and community support services with help from a counselor.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.va.gov/GERIATRICS/pages/Veteran-Directed_Care.asp",
+            "address": "",
+            "note": "Ask a VA social worker about local availability and eligibility."
+          },
+          {
+            "name": "VA Blind and Low-Vision Rehabilitation",
+            "desc": "VA services can help eligible Veterans with visual impairment through assistive technology, mobility training, and support with daily activities.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.va.gov/health-care/about-va-health-benefits/vision-care/blind-low-vision-rehab-services/",
+            "address": "",
+            "note": "Ask your VA medical center for the Visual Impairment Services Team coordinator."
+          },
+          {
+            "name": "VA ATLAS — Private Spaces for VA Video Appointments",
+            "desc": "VA telehealth program offering private equipped spaces for video visits when travel or home internet is a barrier.",
+            "phone": "",
+            "email": "",
+            "website": "https://telehealth.va.gov/atlas",
+            "address": "",
+            "note": "Confirm a nearby participating site and visit eligibility through your VA care team."
           }
         ]
       ]
@@ -1647,6 +1764,15 @@
             "website": "https://www.va.gov/homeless/ssvf/",
             "address": "",
             "note": "For the local provider serving Laurel County and surrounding counties, see Kentucky River Foothills SSVF. You can also call 877-424-3838."
+          },
+          {
+            "name": "VA Mortgage Delinquency and Foreclosure Help",
+            "desc": "Official help for borrowers struggling to make payments on a VA-backed home loan, including guidance on working with the loan servicer.",
+            "phone": "(877) 827-3702",
+            "email": "",
+            "website": "https://www.va.gov/housing-assistance/home-loans/trouble-making-payments/",
+            "address": "",
+            "note": ""
           }
         ]
       ],
@@ -1753,6 +1879,24 @@
             "website": "https://www.va.gov/ogc/accreditation.asp",
             "address": "",
             "note": ""
+          },
+          {
+            "name": "VA Veterans Justice Outreach",
+            "desc": "Helps eligible justice-involved Veterans in courts or jails connect with VA treatment and support services.",
+            "phone": "",
+            "email": "",
+            "website": "https://department.va.gov/homeless/veterans-justice-programs/veterans-justice-outreach/",
+            "address": "",
+            "note": "Use VA’s official coordinator directory for the Lexington area: https://department.va.gov/homeless/veterans-justice-programs/veterans-justice-outreach/vjo-contacts/"
+          },
+          {
+            "name": "VA Health Care for Re-entry Veterans",
+            "desc": "Pre-release planning and post-release connections to health care and community services for eligible Veterans leaving prison.",
+            "phone": "",
+            "email": "",
+            "website": "https://department.va.gov/homeless/veterans-justice-programs/hcrv/",
+            "address": "",
+            "note": "Ask facility re-entry staff to connect with the VA program."
           }
         ]
       ]
@@ -1772,6 +1916,15 @@
             "website": "https://veteransclubinc.org/",
             "address": "4218 Shelbyville Road, Louisville, KY 40207",
             "note": "Address and phone confirmed on the official Veterans Club Inc. contact page."
+          },
+          {
+            "name": "Kentucky Foothills Therapeutic Horsemanship Center — Equine Services for Heroes",
+            "desc": "Free riding lessons for Veterans and first responders, with therapeutic riding and vocational horsemanship options.",
+            "phone": "(606) 965-2158",
+            "email": "",
+            "website": "https://www.kfthc.org/first-responders-and-veterans-programs.html",
+            "address": "",
+            "note": "Contact the center for enrollment requirements and availability."
           }
         ]
       ],
@@ -1948,6 +2101,15 @@
             "website": "https://studentveterans.org/",
             "address": "655 15th Street NW, Suite 320, Washington, DC 20005",
             "note": ""
+          },
+          {
+            "name": "VA National Veterans Sports Programs",
+            "desc": "VA adaptive sports and therapeutic arts opportunities for eligible Veterans, including national events.",
+            "phone": "",
+            "email": "",
+            "website": "https://department.va.gov/veteran-sports/",
+            "address": "",
+            "note": "Check eligibility and application details for each event."
           }
         ]
       ]
@@ -2018,6 +2180,15 @@
             "website": "https://www.va.gov/health-care/get-reimbursed-for-travel-pay/",
             "address": "",
             "note": ""
+          },
+          {
+            "name": "Lexington VA Veterans Transportation Service",
+            "desc": "VA-arranged transportation to appointments for eligible Veterans in the Lexington VA system, with wheelchair-accessible options.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.va.gov/lexington-health-care/programs/transportation-for-veterans/",
+            "address": "",
+            "note": "Confirm your pickup area and eligibility with Lexington VA. This is separate from DAV volunteer vans and travel reimbursement."
           }
         ]
       ]
@@ -2215,6 +2386,15 @@
             "website": "https://www.va.gov/womenvet/",
             "address": "",
             "note": ""
+          },
+          {
+            "name": "Lexington VA Intimate Partner Violence Assistance Program",
+            "desc": "Confidential support, safety planning, and referrals for Veterans and their families affected by intimate partner violence.",
+            "phone": "(859) 233-4511",
+            "email": "",
+            "website": "https://www.socialwork.va.gov/IPV/coordinators.asp",
+            "address": "",
+            "note": "Ask for the Lexington VA Intimate Partner Violence Assistance Program coordinator."
           }
         ]
       ],
