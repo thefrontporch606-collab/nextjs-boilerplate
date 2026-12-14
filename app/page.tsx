@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-config";
 import styles from "./home.module.css";
+import { VeteranStatistics } from "./VeteranStatistics";
+import { Employment } from "./Employment";
 
 const navigation = [
   ["Home", "/"], ["Veteran Support Request", "/request-support"],
@@ -18,11 +20,6 @@ const pathways = [
   { category: "Support services", title: "Request Support From The Front Porch", description: "Get help with housing, food, transportation, health care, and other critical needs.", href: "/request-support", label: "Request Support", art: "support", size: [147, 136] },
   { category: "Resources & directory", title: "Find Veteran Resources", description: "Explore local, regional, Kentucky, and federal resources available to veterans and their families.", href: "/veteran-resources", label: "Explore Resources", art: "resources", size: [146, 126] },
   { category: "Honor & memorial", title: "Honor a Veteran", description: "Visit Hometown Heroes to remember the fallen and recognize the veterans who have served our community.", href: "/hometown-heroes", label: "Visit Hometown Heroes", art: "heroes", size: [140, 141] },
-] as const;
-
-const statisticTitles = [
-  "Veteran homelessness", "Housing risk", "Employment",
-  "PTSD and mental health", "Suicide and care gaps", "Food insecurity",
 ] as const;
 
 export default function HomePage() {
@@ -76,11 +73,7 @@ export default function HomePage() {
             <Image src="/home/online-auction-panel.webp" alt="The Front Porch Online Auction. Bid, support, give back. Supporting veterans in Southeastern Kentucky. Go To Auction." width={715} height={400} unoptimized />
           </Link>
 
-          <section className={styles.statisticsGrid} aria-label="Veteran statistics">
-            {statisticTitles.map((title, index) => (
-              <Image key={title} src={`/home/veteran-stat-${index + 1}.webp`} alt={title} width={334} height={280} unoptimized />
-            ))}
-          </section>
+          <VeteranStatistics />
 
           <section className={styles.newsletter} aria-labelledby="newsletter-title">
             <div>
@@ -102,6 +95,8 @@ export default function HomePage() {
               <p>Newsletter signup is not available yet.</p>
             </div>
           </section>
+
+          <Employment />
         </div>
       </main>
     </div>
