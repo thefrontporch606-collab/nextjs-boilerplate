@@ -430,6 +430,15 @@
             "website": "https://vfwky.org/di/vfw/v2/postroster.asp",
             "address": "113 South Madison St, Louisa, KY 41230",
             "note": "Contact details from the official VFW Department of Kentucky post roster (meeting address spelled 'Madisom' on the roster; corrected here to Madison). Meetings: 1st Tuesday at 6:00 p.m."
+          },
+          {
+            "name": "Disabled American Veterans — Hazard Chapter 64",
+            "desc": "Local DAV chapter for Veteran peer support, information and referrals. Contact the chapter for meeting times and the help currently available.",
+            "phone": "(606) 439-3812",
+            "email": "",
+            "website": "https://davwebsites.dav.org/ky/64/SystemPages/Home.aspx",
+            "address": "165 Industry Dr., Hazard, KY",
+            "note": ""
           }
         ]
       ],
@@ -663,6 +672,15 @@
             "website": "https://www.va.gov/lexington-vet-center/locations/",
             "address": "300 DAV Lane, London, KY 40741 (co-located with DAV Chapter #66)",
             "note": "By appointment only, typically Mon–Fri 8:00 AM–4:30 PM."
+          },
+          {
+            "name": "Lexington Vet Center — Corbin Community Access Point",
+            "desc": "Appointment-only readjustment counseling and other Vet Center services for eligible Veterans and service members. Call the Lexington Vet Center to book the Corbin location.",
+            "phone": "(859) 253-0717",
+            "email": "",
+            "website": "https://www.va.gov/lexington-vet-center/locations/",
+            "address": "American Legion Post 88, 84 E. Wentworth St., Corbin, KY 40701",
+            "note": ""
           }
         ]
       ],
@@ -813,6 +831,24 @@
             "website": "https://www.taps.org/",
             "address": "3101 Wilson Blvd, Suite 600, Arlington, VA 22201",
             "note": "24/7 line: 800-959-TAPS (8277). Office: (202) 588-8277."
+          },
+          {
+            "name": "Vets4Warriors — 24/7 Military Peer Support",
+            "desc": "Confidential around-the-clock peer support for Veterans, service members, and military-connected families and caregivers.",
+            "phone": "(855) 838-8255",
+            "email": "",
+            "website": "https://vets4warriors.com/talk-to-us/",
+            "address": "",
+            "note": "Peer support is not emergency response or clinical care."
+          },
+          {
+            "name": "Roger Wellness — Stop Soldier Suicide",
+            "desc": "Request suicide-prevention support through the current intake for Veterans and service members.",
+            "phone": "(833) 697-6437",
+            "email": "",
+            "website": "https://goroger.org/get-help",
+            "address": "",
+            "note": "Not a substitute for emergency or crisis response; use the Veterans Crisis Line in a crisis."
           }
         ]
       ]
@@ -1100,6 +1136,15 @@
             "website": "https://finance.ky.gov/office-of-the-secretary/office-of-equal-employment-opportunity-contract-compliance/sdvosb/Pages/default.aspx",
             "address": "",
             "note": ""
+          },
+          {
+            "name": "Kentucky AgVets — Farming and Training Resources",
+            "desc": "Kentucky Center for Agriculture and Rural Development resource hub for Veterans and transitioning service members interested in farming. It includes educational material and links to training and funding resources.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.kcard.info/agvetseducationalresources",
+            "address": "",
+            "note": "Check with the provider about current courses or mentoring. Older cohort and grant details may no longer apply."
           }
         ]
       ],
@@ -1150,6 +1195,33 @@
             "website": "https://www.sba.gov/business-guide/grow-your-business/veteran-owned-businesses",
             "address": "409 3rd St. SW, Suite 5700, Washington, DC 20416",
             "note": ""
+          },
+          {
+            "name": "Military SkillBridge",
+            "desc": "Civilian training and work experience for eligible service members approaching separation. Training generally falls within the final 180 days of service, with service-specific limits and command approval.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.skillbridge.mil/programoverview",
+            "address": "",
+            "note": "Ask your transition office about current rules and available providers."
+          },
+          {
+            "name": "SBA Veteran Small Business Certification — VetCert",
+            "desc": "Federal certification for qualifying Veteran-owned and service-disabled Veteran-owned small businesses pursuing government contracting opportunities.",
+            "phone": "",
+            "email": "",
+            "website": "https://veterans.certify.sba.gov/",
+            "address": "",
+            "note": ""
+          },
+          {
+            "name": "USDA Farmer Veterans",
+            "desc": "USDA information on farm loans, conservation assistance, training, and other resources for Veteran and military farmers.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.farmers.gov/your-business/military-veterans",
+            "address": "",
+            "note": "Use the official page to find a USDA Service Center and confirm each program’s requirements."
           }
         ]
       ],
@@ -1181,6 +1253,24 @@
             "email": "info@acp-usa.org",
             "website": "https://www.acp-usa.org/",
             "address": "140 E. 45th St., New York, NY 10017",
+            "note": ""
+          },
+          {
+            "name": "Farmer Veteran Coalition — Membership and Farmer Support",
+            "desc": "National nonprofit connecting military and Veteran farmers with peer networks, agricultural education, and information about the Farmer Veteran Fellowship Fund.",
+            "phone": "",
+            "email": "",
+            "website": "https://farmvetco.org/",
+            "address": "",
+            "note": "Fellowship funding has separate requirements and application periods."
+          },
+          {
+            "name": "SCORE — Veteran Entrepreneurs Resource Hub",
+            "desc": "Free business mentoring and startup resources for Veteran and military-connected entrepreneurs, including help turning a business idea into a plan.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.score.org/veteran-entrepreneurs-resource-hub/",
+            "address": "",
             "note": ""
           }
         ]
@@ -1260,6 +1350,15 @@
             "website": "https://usacares.org/gethelp/",
             "address": "",
             "note": "Eligibility and awards vary by program. Check the application details before applying."
+          },
+          {
+            "name": "kynect benefits — Kentucky assistance portal",
+            "desc": "Apply for or manage Kentucky household benefits such as SNAP, Medicaid, child care assistance and KTAP. This is a general public resource, not a Veteran-only program.",
+            "phone": "(855) 306-8959",
+            "email": "",
+            "website": "https://kynect.ky.gov/benefits/s/",
+            "address": "",
+            "note": ""
           }
         ]
       ],
@@ -1319,6 +1418,24 @@
             "website": "https://www.va.gov/resources/va-debt-management/",
             "address": "",
             "note": "VA health care copay relief is handled separately: https://www.va.gov/health-care/pay-copay-bill/financial-hardship/"
+          },
+          {
+            "name": "VA Automobile Allowance and Adaptive Equipment",
+            "desc": "VA may help with an adapted vehicle or qualifying adaptive equipment for Veterans with certain service-connected disabilities.",
+            "phone": "(800) 827-1000",
+            "email": "",
+            "website": "https://www.va.gov/disability/eligibility/special-claims/automobile-allowance-adaptive-equipment/",
+            "address": "",
+            "note": "Check eligibility and obtain VA approval before buying. The official page links to the application."
+          },
+          {
+            "name": "Social Security Disability — Expedited Processing for Veterans",
+            "desc": "Social Security prioritizes some disability claims for Veterans with a 100% Permanent and Total VA rating and for eligible Wounded Warriors whose disability began during active duty on or after October 1, 2001.",
+            "phone": "(800) 772-1213",
+            "email": "",
+            "website": "https://www.ssa.gov/people/veterans/",
+            "address": "",
+            "note": "Expedited processing does not guarantee approval. Social Security uses its own disability rules."
           }
         ]
       ]
@@ -1609,6 +1726,24 @@
             "website": "https://telehealth.va.gov/atlas",
             "address": "",
             "note": "Confirm a nearby participating site and visit eligibility through your VA care team."
+          },
+          {
+            "name": "VA Dental Care — Eligibility and Enrollment",
+            "desc": "Official eligibility information for direct VA dental care, which depends on the applicable eligibility class. This is separate from the paid dental insurance program.",
+            "phone": "(877) 222-8387",
+            "email": "",
+            "website": "https://www.va.gov/health-care/about-va-health-benefits/dental-care/",
+            "address": "",
+            "note": ""
+          },
+          {
+            "name": "VA Office of Rural Health",
+            "desc": "Official information about VA rural health initiatives, rural care access, telehealth, and programs for rural Veterans.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.ruralhealth.va.gov/",
+            "address": "",
+            "note": "Contact your local VA care team for appointments or enrollment; this office is not a local clinic."
           }
         ]
       ]
@@ -1705,6 +1840,24 @@
             "website": "https://www.voamid.org/locations/supportive-services-for-veterans-and-familiesprogram-kentucky/",
             "address": "2473 Fortune Dr, Ste 110, Lexington, KY 40509",
             "note": ""
+          },
+          {
+            "name": "USDA Rural Development — Kentucky Home Repair Loans and Grants",
+            "desc": "Section 504 loans for eligible very-low-income rural homeowners. Grants may help eligible homeowners age 62 or older remove health and safety hazards or improve accessibility.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants-21",
+            "address": "",
+            "note": "Not Veteran-only. Verify address, income and other eligibility with USDA."
+          },
+          {
+            "name": "USDA Rural Development — Kentucky Direct Home Loans",
+            "desc": "Direct home-purchase loans for eligible low- and very-low-income households in rural Kentucky.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-direct-home-loans-23",
+            "address": "",
+            "note": "Not Veteran-only. Check USDA rural address, income and eligibility requirements."
           }
         ]
       ],
@@ -1795,6 +1948,15 @@
             "email": "",
             "website": "https://t2t.org/",
             "address": "2361 Hylan Blvd., Staten Island, NY 10306",
+            "note": ""
+          },
+          {
+            "name": "Purple Heart Homes — Veteran Housing and Accessibility",
+            "desc": "Housing repairs and accessibility improvements for qualifying Veterans. Check program eligibility, project requirements and current capacity directly with the nonprofit.",
+            "phone": "",
+            "email": "",
+            "website": "https://www.purplehearthomesusa.org/",
+            "address": "",
             "note": ""
           }
         ]
@@ -1925,6 +2087,15 @@
             "website": "https://www.kfthc.org/first-responders-and-veterans-programs.html",
             "address": "",
             "note": "Contact the center for enrollment requirements and availability."
+          },
+          {
+            "name": "KDVA — Kentucky Gold Star Families Program",
+            "desc": "State recognition and support for Gold Star Families, including connections to family resources, remembrance, and education and scholarship information.",
+            "phone": "",
+            "email": "",
+            "website": "https://veterans.ky.gov/Veterans-Programs/Pages/Gold-Star-Families-Program-.aspx",
+            "address": "",
+            "note": "Check the official program page for current options and eligibility."
           }
         ]
       ],
@@ -2110,6 +2281,33 @@
             "website": "https://department.va.gov/veteran-sports/",
             "address": "",
             "note": "Check eligibility and application details for each event."
+          },
+          {
+            "name": "National Resource Directory",
+            "desc": "Federal directory of services for service members, Veterans, military families and caregivers. Search by location and topic for benefits, employment, housing, health and other support.",
+            "phone": "",
+            "email": "",
+            "website": "https://nrd.gov/",
+            "address": "",
+            "note": ""
+          },
+          {
+            "name": "Elizabeth Dole Foundation — Hidden Heroes",
+            "desc": "Resource navigation, community support and assistance programs for military and Veteran caregivers. Eligibility and availability vary by program.",
+            "phone": "",
+            "email": "",
+            "website": "https://hiddenheroes.org/get-immediate-help/",
+            "address": "",
+            "note": ""
+          },
+          {
+            "name": "Soldiers’ Angels — Get Support",
+            "desc": "Program directory for eligible Veterans, service members and military families, including food assistance and family support. Check program and local availability before registering.",
+            "phone": "",
+            "email": "",
+            "website": "https://soldiersangels.org/get-support/",
+            "address": "",
+            "note": ""
           }
         ]
       ]
@@ -2118,6 +2316,20 @@
   {
     "title": "12. Substance Use & Addiction Recovery",
     "groups": [
+      [
+        "Local",
+        [
+          {
+            "name": "Laurel County Health Department — Harm Reduction and Naloxone",
+            "desc": "Free naloxone is available through the county health department’s harm reduction program during service hours. Call to confirm availability.",
+            "phone": "(606) 864-5187",
+            "email": "",
+            "website": "https://www.laurelcohealthdept.org/harm-reduction",
+            "address": "525 Whitley St., London, KY 40741",
+            "note": "The program page gives up-to-date hours and entrance information."
+          }
+        ]
+      ],
       [
         "Federal",
         [
@@ -2146,6 +2358,20 @@
   {
     "title": "13. Transportation to VA Appointments",
     "groups": [
+      [
+        "Local",
+        [
+          {
+            "name": "RTEC — Rural Transit Enterprises Coordinated",
+            "desc": "Demand-response rides across Southeastern and South-Central Kentucky, including trips for Veterans to medical facilities. Serves Bell, Knox, Laurel, McCreary, Pulaski, Rockcastle, Wayne, Whitley and other counties.",
+            "phone": "(606) 256-9835",
+            "email": "",
+            "website": "https://www.ridertec.org/",
+            "address": "",
+            "note": "Call dispatch to confirm pickup coverage, fare and advance booking."
+          }
+        ]
+      ],
       [
         "State",
         [
@@ -2303,6 +2529,15 @@
             "website": "https://transportation.ky.gov",
             "address": "Apply at any KY Circuit Court Clerk / DMV Office",
             "note": ""
+          },
+          {
+            "name": "Kentucky Disabled Veteran Plate — Free Registration Application",
+            "desc": "Kentucky’s free plate application covers qualifying Kentucky residents with a 100% service-connected VA rating, qualifying VA vehicle-purchase assistance, or a Medal of Honor.",
+            "phone": "",
+            "email": "",
+            "website": "https://transportation.ky.gov/Organizational-Resources/Forms/TC%2096-217.pdf",
+            "address": "",
+            "note": "A 50–99% rating alone does not qualify for this free plate. Bring Form TC 96-217 and required proof to the county clerk."
           }
         ]
       ],
@@ -2500,6 +2735,15 @@
             "website": "https://www.laurelcohealthdept.org/",
             "address": "525 Whitley Street, London, KY 40741",
             "note": "Official site also lists (606) 878-7754. Hours: Monday–Friday 8:00 a.m.–4:00 p.m."
+          },
+          {
+            "name": "Corbin United Effort",
+            "desc": "Corbin-area food pantry and basic-needs assistance. Call to ask about current rent or utility help and pickup location.",
+            "phone": "(606) 528-7523",
+            "email": "",
+            "website": "https://www.dorthae.org/our-ministries",
+            "address": "",
+            "note": "This is a community resource, not Veterans-only."
           }
         ]
       ]
