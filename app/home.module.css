@@ -10,10 +10,10 @@
 .nav a:not(:last-child) { border-right: 1px solid #a6b3c5; }
 .nav a:hover { text-decoration: underline; text-underline-offset: .23em; }
 .hero { display: block; width: 100%; height: auto; }
-.wrap { max-width: 88rem; padding: 0 2.6% max(4%,3rem); margin: auto; }
-.lines { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: stretch; gap: 8%; padding: 2.2% 1.2% 3.8%; }
+.wrap { max-width: 88rem; padding: 0 3.1% max(4%,3rem); margin: auto; }
+.lines { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: stretch; gap: 2.2%; padding: 10.8% 0 5.1%; margin-inline: -1.25%; }
 .lines a { display: grid; place-items: center; min-height: 44px; border-radius: .45rem; }
-.lines img { width: 100%; max-width: 280px; height: auto; }
+.lines img { width: 100%; height: auto; }
 .cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2.05%; }
 .card, .newsletter { background: linear-gradient(125deg,white,#edf4f8); border: 1px solid #b7c4d2; border-radius: clamp(6px,1.8vw,22px); box-shadow: 0 clamp(2px,.55vw,7px) clamp(3px,1vw,13px) #10254226; }
 .card { min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(5px,1.85vw,23px) clamp(4px,1.15vw,15px) clamp(7px,2.35vw,29px); text-decoration: none; }
@@ -23,14 +23,13 @@
 .cardArt img { position: absolute; inset: 0; object-fit: contain; width: 100%; height: 100%; mix-blend-mode: multiply; }
 .card h2,.newsletter h2 { font-size: clamp(10px,2.58vw,32px); line-height: 1.08; margin: .12em 0 .5em; font-weight: 800; }
 .description { font-size: clamp(7.5px,1.83vw,23px); line-height: 1.28; margin: 0 0 .9em; }
-.button,.auctionButton,.newsFields button { display: inline-flex; justify-content: center; align-items: center; gap: .3em; background: linear-gradient(#c71831,#a00822); color: #fff; font-weight: 800; box-shadow: 0 2px 5px #57051430,inset 0 0 0 1px #ec8e8f; }
+.button,.newsFields button { display: inline-flex; justify-content: center; align-items: center; gap: .3em; background: linear-gradient(#c71831,#a00822); color: #fff; font-weight: 800; box-shadow: 0 2px 5px #57051430,inset 0 0 0 1px #ec8e8f; }
 .button { width: 88%; min-height: clamp(18px,4.7vw,58px); margin-top: auto; border-radius: clamp(3px,1.15vw,14px); padding: .42em .25em; font-size: clamp(5.5px,1.54vw,18px); text-transform: uppercase; line-height: 1.1; }
-.card:hover .button,.auction:hover .auctionButton { background: #840a22; }
-.updates { display: grid; grid-template-columns: 513fr 436fr; align-items: center; gap: 2%; margin-top: 9.6%; }
-.statistics { margin: 0; }
-.statistics img,.auction img { width: 100%; height: auto; }
-.auction { display: grid; justify-items: center; text-decoration: none; }
-.auctionButton { margin-top: .35em; padding: .25em .9em; min-height: clamp(20px,3.1vw,40px); border-radius: clamp(3px,.62vw,8px); font-size: clamp(8px,1.43vw,17px); }
+.card:hover .button { background: #840a22; }
+.auctionPanel { display: block; width: 78.35%; margin: 8.1% auto 0; }
+.auctionPanel img { width: 100%; height: auto; }
+.statisticsGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); row-gap: clamp(10px,2.3vw,32px); column-gap: 2%; margin: 8.8% 1.5% 0; }
+.statisticsGrid img { display: block; width: 100%; height: auto; }
 .newsletter { width: 69%; margin: 6% auto 0; padding: 1.8%; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3%; }
 .newsletter h2 { font-size: clamp(8.5px,2.13vw,25px); margin: 0; }
 .newsletter .category { font-size: clamp(5.5px,1.01vw,12px); }
