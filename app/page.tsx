@@ -20,15 +20,6 @@ const pathways = [
   { category: "Honor & memorial", title: "Honor a Veteran", description: "Visit Hometown Heroes to remember the fallen and recognize the veterans who have served our community.", href: "/hometown-heroes", label: "Visit Hometown Heroes", art: "heroes", size: [140, 141] },
 ] as const;
 
-const resources = [
-  ["Housing and homelessness", "https://www.va.gov/homeless/"],
-  ["Rent and utility assistance", "/request-support"],
-  ["Employment and training", "https://www.va.gov/careers-employment/"],
-  ["PTSD and mental health", "https://www.mentalhealth.va.gov/"],
-  ["Crisis support", "https://www.veteranscrisisline.net/"],
-  ["Food assistance", "/veteran-resources"],
-] as const;
-
 export default function HomePage() {
   return (
     <div className={styles.home}>
@@ -58,7 +49,6 @@ export default function HomePage() {
             {lines.map(({name, instruction, tel, art, size}) => (
               <a key={tel} href={tel} aria-label={`${name}. ${instruction}`}>
                 <Image src={`/home/${art}.webp`} alt="" width={size[0]} height={size[1]} unoptimized />
-                <span className={styles.lineNumber}>{instruction}</span>
               </a>
             ))}
           </section>
@@ -78,17 +68,12 @@ export default function HomePage() {
           </section>
 
           <section className={styles.updates} aria-label="Veteran assistance and auction">
-            <div className={styles.help}>
-              <h2 className={styles.srOnly}>Find help by need</h2>
-              <ul>
-                {resources.map(([label, href], index) => (
-                  <li key={label}><a href={href}><span aria-hidden="true">{index + 1}</span>{label}<b aria-hidden="true">›</b></a></li>
-                ))}
-              </ul>
-            </div>
-            <Link className={styles.auction} href="/auction" aria-label="See the Helping Heroes online charity auction. Bidding opens later.">
+            <figure className={styles.statistics}>
+              <Image src="/home/veteran-statistics.webp" alt="Veteran statistics infographic: veteran homelessness, housing risk, employment, PTSD and mental health, suicide and care gaps, and food insecurity." width={513} height={287} unoptimized />
+            </figure>
+            <Link className={styles.auction} href="/auction">
               <Image src="/home/auction.webp" alt="The Front Porch Online Auction. Bid, support, give back." width={436} height={240} unoptimized />
-              <span>Auction preview <span aria-hidden="true">→</span></span>
+              <span className={styles.auctionButton}>Go To Auction <span aria-hidden="true">→</span></span>
             </Link>
           </section>
 
@@ -97,13 +82,19 @@ export default function HomePage() {
               <p className={styles.category}>The Front Porch · Community Newsletter</p>
               <div className={styles.newsTitle}>
                 <Image src="/home/newsletter.webp" alt="" width={75} height={75} unoptimized />
-                <h2 id="newsletter-title">The Front Porch Newsletter</h2>
+                <h2 id="newsletter-title">Sign Up for The Front Porch Newsletter</h2>
               </div>
-              <p>Veteran news, local resources, and event and auction announcements.</p>
+              <p><strong>Veteran News · Resources · Event &amp; Auction Announcements · Raffles</strong></p>
+              <p>Stay up to date with critical veteran updates, community resources, upcoming events, and raffles.</p>
             </div>
             <div className={styles.newsStatus}>
-              <p><strong>Email signup is coming soon.</strong></p>
-              <Link href="/auction">See the auction preview <span aria-hidden="true">→</span></Link>
+              <p className={styles.category}>Get updates direct to your inbox</p>
+              <div className={styles.newsFields}>
+                <label className={styles.srOnly} htmlFor="newsletter-email">Email address</label>
+                <input id="newsletter-email" type="email" placeholder="Enter your email address" disabled />
+                <button type="button" disabled>Sign Up Now <span aria-hidden="true">→</span></button>
+              </div>
+              <p>Newsletter signup is not available yet.</p>
             </div>
           </section>
         </div>
