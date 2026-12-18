@@ -10,14 +10,16 @@ export const metadata: Metadata = {
 };
 
 const sponsors: Sponsor[] = [
-  { name: "Clark Beverage Group, Inc.", logo: "/auction/sponsors/clark-beverage-group.webp" },
+  { name: "Clark Beverage Group, Inc.", logo: "/auction/sponsors/clark-beverage-group-supplied.webp" },
   { name: "Cincinnati Reds", logo: "/auction/sponsors/cincinnati-reds.webp" },
   { name: "Tennessee Titans", logo: "/auction/sponsors/tennessee-titans.webp" },
   { name: "Cleveland Browns", logo: "/auction/sponsors/cleveland-browns.webp" },
   { name: "St. Louis Cardinals", logo: "/auction/sponsors/st-louis-cardinals.webp" },
-  { name: "Richard Petty", logo: "/auction/sponsors/richard-petty.webp", darkBackground: true },
+  { name: "Richard Petty Motorsports", logo: "/auction/sponsors/richard-petty-motorsports.webp" },
   { name: "Ale-8-One", logo: "/auction/sponsors/ale-8-one.webp" },
   { name: "Dueling Grounds Distillery", logo: "/auction/sponsors/dueling-grounds-distillery.webp" },
+  { name: "Cinema Social", logo: "/auction/sponsors/cinema-social.webp" },
+  { name: "Harbor Freight", logo: "/auction/sponsors/harbor-freight.webp" },
 ];
 
 export default function AuctionPage() {

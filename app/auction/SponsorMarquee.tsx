@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useId, useState } from "react";
 import styles from "./auction.module.css";
 
-export type Sponsor = { name: string; logo: string; darkBackground?: boolean };
+export type Sponsor = { name: string; logo: string };
 
 export function SponsorMarquee({ sponsors }: { sponsors: Sponsor[] }) {
   const [paused, setPaused] = useState(false);
@@ -19,7 +19,7 @@ export function SponsorMarquee({ sponsors }: { sponsors: Sponsor[] }) {
       aria-label={copy ? undefined : "Auction sponsors and supporters"}
       role="list"
     >
-      {sponsors.map(({ name, logo, darkBackground }) => (
+      {sponsors.map(({ name, logo }) => (
         <li className={styles.tile} key={name}>
           <Image
             src={logo}
@@ -27,7 +27,6 @@ export function SponsorMarquee({ sponsors }: { sponsors: Sponsor[] }) {
             width={240}
             height={90}
             loading="eager"
-            data-dark-background={darkBackground || undefined}
             unoptimized
           />
           <span className={styles.sponsorName}>{name}</span>
