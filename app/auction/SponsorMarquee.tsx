@@ -12,33 +12,38 @@ export function SponsorMarquee({ sponsors }: { sponsors: Sponsor[] }) {
 
   if (!sponsors.length) return null;
 
-  function renderLogos(isMirror: boolean) {
-    const repeats = Math.max(1, Math.ceil(6 / sponsors.length));
-    return Array.from({ length: repeats }, (_, index) =>
-      sponsors.map(({ name, logo, darkBackground }) => (
-        <li className={styles.tile} key={`${index}:${name}`} aria-hidden={isMirror || index > 0 || undefined}>
-          <Image src={logo} alt={isMirror || index > 0 ? "" : name} width={240} height={90} loading="eager" data-dark-background={darkBackground || undefined} unoptimized />
+  const tiles = (copy: boolean) => (
+    <ul
+      className={styles.group}
+      aria-hidden={copy || undefined}
+      aria-label={copy ? undefined : "Auction sponsors and supporters"}
+      role="list"
+    >
+      {sponsors.map(({ name, logo, darkBackground }) => (
+        <li className={styles.tile} key={name}>
+          <Image
+            src={logo}
+            alt=""
+            width={240}
+            height={90}
+            loading="eager"
+            data-dark-background={darkBackground || undefined}
+            unoptimized
+          />
+          <span className={styles.sponsorName}>{name}</span>
         </li>
-      )),
-    );
-  }
+      ))}
+    </ul>
+  );
 
   return (
-    <section aria-labelledby="auction-sponsors" className={styles.sponsors}>
-      <div className={styles.ribbon}>
-        <div className={styles.ribbonInner}>
-          <h2 id="auction-sponsors">Auction sponsors &amp; supporters</h2>
-          <button className={styles.pause} type="button" aria-controls={logosId} onClick={() => setPaused(value => !value)}>
-            {paused ? "Resume logos" : "Pause logos"}
-          </button>
-        </div>
-      </div>
+    <section aria-label="Auction sponsor banner" className={styles.sponsors}>
       <div className={styles.viewport} id={logosId} data-paused={paused}>
-        <div className={styles.track}>
-          <ul className={styles.group} aria-label="Sponsor and supporter logos">{renderLogos(false)}</ul>
-          <ul className={styles.group} aria-hidden="true">{renderLogos(true)}</ul>
-        </div>
+        <div className={styles.track}>{tiles(false)}{tiles(true)}</div>
       </div>
+      <button className={styles.pause} type="button" aria-controls={logosId} onClick={() => setPaused(value => !value)}>
+        {paused ? "Resume logos" : "Pause logos"}
+      </button>
     </section>
   );
 }
