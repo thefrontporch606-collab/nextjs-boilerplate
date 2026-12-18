@@ -4,7 +4,7 @@
   background: #fff; border-bottom: 1px solid #e0e6ee;
 }
 .viewport { width: 100%; overflow: hidden; container-type: inline-size; }
-.track { display: flex; flex-flow: row nowrap; width: max-content; animation: sponsor-roll 38s linear infinite; }
+.track { display: flex; flex-flow: row nowrap; width: max-content; animation: sponsor-roll 46s linear infinite; }
 .viewport[data-paused="true"] .track { animation-play-state: paused; }
 /* Equal-width copies go edge to edge, so half the track is exactly one cycle. */
 .group {
@@ -15,8 +15,7 @@
   display: grid; justify-items: center; align-content: center; grid-template-rows: 4.05rem 2rem;
   gap: .25rem; flex: 0 0 auto; width: clamp(8.75rem, 12.5cqw, 13rem); min-height: 7.5rem; padding-inline: .45rem;
 }
-.tile img { display: block; width: 100%; height: 4.05rem; object-fit: contain; }
-.tile img[data-dark-background="true"] { width: min(100%, 9rem); background: #102442; border-radius: .25rem; padding: .2rem .45rem; }
+.tile img { display: block; width: min(100%, 9.5rem); height: 4.05rem; object-fit: contain; }
 .sponsorName {
   display: grid; place-items: center; text-align: center; color: #102442;
   font-size: .78rem; line-height: 1.15; font-weight: 750;
